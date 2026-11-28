@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 140" width="1120" height="280">
+  <title>PeteKen Drive logo</title>
+  <style>@import url("https://fonts.googleapis.com/css2?family=Racing+Sans+One&amp;display=swap");</style>
+  <g id="mark">
+    <!-- badge ring with white disc -->
+    <circle cx="74" cy="58" r="50" fill="#000000"/>
+    <circle cx="74" cy="58" r="41" fill="#FFFFFF"/>
+    <!-- grey crowned crane peeking over the roof -->
+    <path d="M70 60 C70 50 74 44 78 40" fill="none" stroke="#7A7A7F" stroke-width="7" stroke-linecap="round"/>
+    <ellipse cx="79" cy="35" rx="7" ry="6" fill="#000000"/>
+    <ellipse cx="81" cy="35" rx="3.4" ry="2.8" fill="#FFFFFF"/>
+    <ellipse cx="80" cy="42" rx="2.2" ry="2.8" fill="#D90000"/>
+    <path d="M85 33 L96 37 L85 38 Z" fill="#3A3A3D"/>
+    <g stroke="#FCDC04" stroke-width="2" stroke-linecap="round"><path d="M76 29 L70 20"/><path d="M77 28 L74 18"/><path d="M79 28 L79 17"/><path d="M80 28 L84 18"/><path d="M81 29 L88 21"/><path d="M75 30 L67 24"/></g>
+    <!-- road in flag stripes -->
+    <rect x="4" y="122" width="47" height="6" fill="#000000"/>
+    <rect x="51" y="122" width="46" height="6" fill="#FCDC04"/>
+    <rect x="97" y="122" width="47" height="6" fill="#D90000"/>
+    <!-- full-size luxury SUV, rear view with tall taillights -->
+    <g transform="translate(14,40) scale(0.6)">
+      <rect x="22" y="126" width="26" height="24" rx="5" fill="#000000"/>
+      <rect x="152" y="126" width="26" height="24" rx="5" fill="#000000"/>
+      <path d="M12 136 L12 92 Q12 84 20 82 L26 82 L33 28 Q35 18 46 18 L154 18 Q165 18 167 28 L174 82 L180 82 Q188 84 188 92 L188 136 Q188 140 182 140 L18 140 Q12 140 12 136 Z" fill="#000000"/>
+      <rect x="42" y="12" width="116" height="9" rx="4" fill="#000000"/>
+      <rect x="84" y="15" width="32" height="3" rx="1.5" fill="#FF2A2A"/>
+      <path d="M46 28 L154 28 L158 74 L42 74 Z" fill="#59606B"/>
+      <path d="M52 32 L66 32 L50 70 L46 70 Z" fill="#FFFFFF" opacity=".22"/>
+      <path d="M35 26 L42 23 L36 82 L32 121 L20 121 L24 84 L28 80 Z" fill="#E0161E"/>
+      <path d="M165 26 L158 23 L164 82 L168 121 L180 121 L176 84 L172 80 Z" fill="#E0161E"/>
+      <path d="M38.5 27 L32.5 82 L27 118 M161.5 27 L167.5 82 L173 118" fill="none" stroke="#FF8A8A" stroke-width="1.8" stroke-linejoin="round"/>
+      <rect x="60" y="88" width="80" height="4" rx="2" fill="#C3C7CE"/>
+      <path d="M92 96 L108 96 L106 110 L100 114 L94 110 Z" fill="#000000" stroke="#FFFFFF" stroke-width="1.5"/>
+      <rect x="95" y="99" width="10" height="3.5" fill="#000000"/><rect x="95" y="102.5" width="10" height="3.5" fill="#FCDC04"/><rect x="95.5" y="106" width="9" height="3.5" fill="#D90000"/>
+      <rect x="80" y="116" width="40" height="12" rx="2" fill="#2A2A2E" stroke="#C3C7CE" stroke-width="1.5"/>
+      <path d="M30 132 H170" stroke="#C3C7CE" stroke-width="3" stroke-linecap="round"/>
+      <rect x="20" y="126" width="12" height="3" rx="1.5" fill="#E0161E"/><rect x="168" y="126" width="12" height="3" rx="1.5" fill="#E0161E"/>
+    </g>
+  </g>
+  <!-- Wordmark -->
+  <text x="164" y="74" font-family="Racing Sans One, Arial Black, Arial, sans-serif" font-size="56" fill="#000000">PeteKen<tspan fill="#D90000"> Drive</tspan></text>
+  <rect x="166" y="88" width="122" height="6" fill="#000000"/>
+  <rect x="288" y="88" width="122" height="6" fill="#FCDC04"/>
+  <rect x="410" y="88" width="122" height="6" fill="#D90000"/>
+  <text x="167" y="118" font-family="Arial, sans-serif" font-weight="700" font-size="15" letter-spacing="5" fill="#3A3A3D">CHAUFFEUR CAR HIRE · UGANDA</text>
+</svg>
